@@ -3,6 +3,8 @@
 - Extract the contents of the ZIP File side it.
 - - Use either `WinRAR` or `7Zip`
 
+***
+
 ## Updating
 - Delete the old Folder.
 - Redo the Installation above.
